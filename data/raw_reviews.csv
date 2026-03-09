@@ -1,0 +1,701 @@
+﻿text,stars,sentiment,product
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Nike Air Max 270
+"Très mauvaise expérience, produit défectueux et livraison en retard.",2,negative,Robe d'été femme
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Écouteurs sans fil
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Coussin décoratif
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Casque Bluetooth JBL
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",4,positive,Djellaba homme marocaine
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Coussin décoratif
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Coussin décoratif
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Réfrigérateur LG 300L
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Réfrigérateur LG 300L
+"Service client inexistant, produit défectueux. À éviter absolument.",1,negative,Parfum Dior (tester)
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Écouteurs sans fil
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,4,positive,Écouteurs sans fil
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Coussin décoratif
+Très déçu ! Le produit ne correspond pas du tout à la description.,1,negative,Nike Air Max 270
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Casque Bluetooth JBL
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,iPhone 13 (reconditionné)
+Très déçu ! Le produit ne correspond pas du tout à la description.,1,negative,Réfrigérateur LG 300L
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Robe d'été femme
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,iPhone 13 (reconditionné)
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Nike Air Max 270
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Samsung Galaxy A15
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",2,negative,Chaussures enfant
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",5,positive,Adidas Ultraboost 22
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",5,positive,Shampoing L'Oréal Elvive
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Machine à laver Beko 7kg
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Djellaba homme marocaine
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",4,positive,Service à thé marocain
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Crème Nivea visage
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",4,positive,Table basse salon
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",5,positive,Machine à laver Beko 7kg
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Nike Air Max 270
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,iPhone 13 (reconditionné)
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,iPhone 13 (reconditionné)
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",4,positive,Adidas Ultraboost 22
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Crème Nivea visage
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Coussin décoratif
+3 jours pour la livraison puis produit cassé. Inadmissible !,1,negative,Robe d'été femme
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Tecno Spark 20C
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,Nike Air Max 270
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Djellaba homme marocaine
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,Machine à laver Beko 7kg
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Crème Nivea visage
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Écouteurs sans fil
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Chaussures enfant
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Parfum Dior (tester)
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Cartable scolaire
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Réfrigérateur LG 300L
+Très bon article ! Correspond bien à la description. Je rachèterai.,5,positive,Chaussures enfant
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Nike Air Max 270
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Chaussures enfant
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,iPhone 13 (reconditionné)
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",1,negative,Parfum Dior (tester)
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Nike Air Max 270
+"Bon produit, solide et durable. Je le recommande sans hésitation.",4,positive,Coussin décoratif
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Cartable scolaire
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,iPhone 13 (reconditionné)
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,5,positive,Table basse salon
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,Écouteurs sans fil
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Poêle Tefal 28cm
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",5,positive,Casque Bluetooth JBL
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Samsung Galaxy A15
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,2,negative,iPhone 13 (reconditionné)
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",5,positive,Nike Air Max 270
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Service à thé marocain
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Casque Bluetooth JBL
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,4,positive,Adidas Ultraboost 22
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Nike Air Max 270
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",5,positive,Écouteurs sans fil
+"Très mauvaise expérience, produit défectueux et livraison en retard.",2,negative,Montre homme
+Pas mal pour le prix. Quelques petits défauts mais dans l'ensemble OK.,3,neutral,Crème Nivea visage
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Table basse salon
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,iPhone 13 (reconditionné)
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Montre homme
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Tecno Spark 20C
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,2,negative,Robe d'été femme
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Tecno Spark 20C
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Parfum Dior (tester)
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,4,positive,Casque Bluetooth JBL
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Poêle Tefal 28cm
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",4,positive,Machine à laver Beko 7kg
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Cartable scolaire
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Poêle Tefal 28cm
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",4,positive,Machine à laver Beko 7kg
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,Parfum Dior (tester)
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Table basse salon
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Samsung Galaxy A15
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Machine à laver Beko 7kg
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,4,positive,Parfum Dior (tester)
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Robe d'été femme
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Samsung Galaxy A15
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Shampoing L'Oréal Elvive
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Chaussures enfant
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Parfum Dior (tester)
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Service à thé marocain
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Shampoing L'Oréal Elvive
+"Très mauvaise expérience, produit défectueux et livraison en retard.",2,negative,Réfrigérateur LG 300L
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",5,positive,Machine à laver Beko 7kg
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Shampoing L'Oréal Elvive
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,Table basse salon
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Crème Nivea visage
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,iPhone 13 (reconditionné)
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Machine à laver Beko 7kg
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Casque Bluetooth JBL
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,4,positive,Écouteurs sans fil
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Parfum Dior (tester)
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",4,positive,Shampoing L'Oréal Elvive
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Poêle Tefal 28cm
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Machine à laver Beko 7kg
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",5,positive,Parfum Dior (tester)
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,Adidas Ultraboost 22
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Machine à laver Beko 7kg
+Très bon article ! Correspond bien à la description. Je rachèterai.,4,positive,Robe d'été femme
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",4,positive,Poêle Tefal 28cm
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,iPhone 13 (reconditionné)
+Très bon article ! Correspond bien à la description. Je rachèterai.,5,positive,Machine à laver Beko 7kg
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Poêle Tefal 28cm
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Montre homme
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Coussin décoratif
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Table basse salon
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,1,negative,Montre homme
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Parfum Dior (tester)
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Shampoing L'Oréal Elvive
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,2,negative,Shampoing L'Oréal Elvive
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Machine à laver Beko 7kg
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Chaussures enfant
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Poêle Tefal 28cm
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Machine à laver Beko 7kg
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Service à thé marocain
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Service à thé marocain
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",4,positive,Écouteurs sans fil
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Montre homme
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",4,positive,Shampoing L'Oréal Elvive
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Montre homme
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Montre homme
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",5,positive,Montre homme
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",5,positive,Shampoing L'Oréal Elvive
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Table basse salon
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Table basse salon
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Réfrigérateur LG 300L
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",4,positive,Djellaba homme marocaine
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Cartable scolaire
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Shampoing L'Oréal Elvive
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",1,negative,Casque Bluetooth JBL
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",2,negative,Casque Bluetooth JBL
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Coussin décoratif
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",1,negative,iPhone 13 (reconditionné)
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Nike Air Max 270
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,Parfum Dior (tester)
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,5,positive,Casque Bluetooth JBL
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",4,positive,Crème Nivea visage
+Très bon article ! Correspond bien à la description. Je rachèterai.,5,positive,Parfum Dior (tester)
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Robe d'été femme
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,4,positive,Shampoing L'Oréal Elvive
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Robe d'été femme
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Nike Air Max 270
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,iPhone 13 (reconditionné)
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Tecno Spark 20C
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Poêle Tefal 28cm
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Cartable scolaire
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Tecno Spark 20C
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Djellaba homme marocaine
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Crème Nivea visage
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Poêle Tefal 28cm
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,2,negative,Réfrigérateur LG 300L
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Réfrigérateur LG 300L
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Machine à laver Beko 7kg
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Table basse salon
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Casque Bluetooth JBL
+Pas mal pour le prix. Quelques petits défauts mais dans l'ensemble OK.,3,neutral,Samsung Galaxy A15
+"Service client inexistant, produit défectueux. À éviter absolument.",2,negative,Réfrigérateur LG 300L
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Service à thé marocain
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",4,positive,Coussin décoratif
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Montre homme
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",1,negative,Parfum Dior (tester)
+Très bon article ! Correspond bien à la description. Je rachèterai.,4,positive,Service à thé marocain
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Chaussures enfant
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,Poêle Tefal 28cm
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Djellaba homme marocaine
+"Très mauvaise expérience, produit défectueux et livraison en retard.",2,negative,Casque Bluetooth JBL
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Coussin décoratif
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Djellaba homme marocaine
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Écouteurs sans fil
+Très bon article ! Correspond bien à la description. Je rachèterai.,4,positive,Coussin décoratif
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Crème Nivea visage
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Réfrigérateur LG 300L
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Robe d'été femme
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,5,positive,Chaussures enfant
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,Casque Bluetooth JBL
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Réfrigérateur LG 300L
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Crème Nivea visage
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Casque Bluetooth JBL
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Nike Air Max 270
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",1,negative,Chaussures enfant
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Réfrigérateur LG 300L
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,2,negative,Parfum Dior (tester)
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",4,positive,Casque Bluetooth JBL
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,Cartable scolaire
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",5,positive,Écouteurs sans fil
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Table basse salon
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",5,positive,Réfrigérateur LG 300L
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",4,positive,Poêle Tefal 28cm
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Parfum Dior (tester)
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,1,negative,Tecno Spark 20C
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Écouteurs sans fil
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",5,positive,Samsung Galaxy A15
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Tecno Spark 20C
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Shampoing L'Oréal Elvive
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Machine à laver Beko 7kg
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,2,negative,Casque Bluetooth JBL
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Réfrigérateur LG 300L
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Service à thé marocain
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,4,positive,Cartable scolaire
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Parfum Dior (tester)
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Djellaba homme marocaine
+3 jours pour la livraison puis produit cassé. Inadmissible !,1,negative,Montre homme
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,iPhone 13 (reconditionné)
+Très bon article ! Correspond bien à la description. Je rachèterai.,5,positive,iPhone 13 (reconditionné)
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Nike Air Max 270
+Pas mal pour le prix. Quelques petits défauts mais dans l'ensemble OK.,3,neutral,Samsung Galaxy A15
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Parfum Dior (tester)
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",1,negative,Parfum Dior (tester)
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Robe d'été femme
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",4,positive,Djellaba homme marocaine
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Écouteurs sans fil
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Service à thé marocain
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Robe d'été femme
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Table basse salon
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Crème Nivea visage
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Djellaba homme marocaine
+Très déçu ! Le produit ne correspond pas du tout à la description.,2,negative,Coussin décoratif
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,4,positive,Machine à laver Beko 7kg
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",1,negative,Poêle Tefal 28cm
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Machine à laver Beko 7kg
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Écouteurs sans fil
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Machine à laver Beko 7kg
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Chaussures enfant
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Robe d'été femme
+"J'adore ce produit ! Conforme à la description, rien à redire.",5,positive,Djellaba homme marocaine
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Montre homme
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",5,positive,iPhone 13 (reconditionné)
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Parfum Dior (tester)
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Service à thé marocain
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Adidas Ultraboost 22
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Robe d'été femme
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Montre homme
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Casque Bluetooth JBL
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Coussin décoratif
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Coussin décoratif
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",5,positive,iPhone 13 (reconditionné)
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Nike Air Max 270
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",1,negative,Table basse salon
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Tecno Spark 20C
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Poêle Tefal 28cm
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Table basse salon
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,Coussin décoratif
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",5,positive,Poêle Tefal 28cm
+"Bon produit, solide et durable. Je le recommande sans hésitation.",5,positive,Poêle Tefal 28cm
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Service à thé marocain
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Machine à laver Beko 7kg
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Tecno Spark 20C
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,Chaussures enfant
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",4,positive,iPhone 13 (reconditionné)
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Coussin décoratif
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Coussin décoratif
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",4,positive,Machine à laver Beko 7kg
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Crème Nivea visage
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",4,positive,Chaussures enfant
+Très bon article ! Correspond bien à la description. Je rachèterai.,4,positive,Table basse salon
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,Robe d'été femme
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",2,negative,Robe d'été femme
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Djellaba homme marocaine
+"J'adore ce produit ! Conforme à la description, rien à redire.",4,positive,Parfum Dior (tester)
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",1,negative,Réfrigérateur LG 300L
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",5,positive,Samsung Galaxy A15
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Chaussures enfant
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Parfum Dior (tester)
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",2,negative,Shampoing L'Oréal Elvive
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",1,negative,iPhone 13 (reconditionné)
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",1,negative,Écouteurs sans fil
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Écouteurs sans fil
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",5,positive,Djellaba homme marocaine
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",4,positive,Nike Air Max 270
+"Service client inexistant, produit défectueux. À éviter absolument.",2,negative,Poêle Tefal 28cm
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Coussin décoratif
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",5,positive,Service à thé marocain
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",1,negative,Service à thé marocain
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Poêle Tefal 28cm
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Cartable scolaire
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Chaussures enfant
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Poêle Tefal 28cm
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Cartable scolaire
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Chaussures enfant
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Table basse salon
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Écouteurs sans fil
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Montre homme
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Coussin décoratif
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,2,negative,Chaussures enfant
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Service à thé marocain
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Parfum Dior (tester)
+Très déçu ! Le produit ne correspond pas du tout à la description.,1,negative,Table basse salon
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,Écouteurs sans fil
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Coussin décoratif
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",5,positive,Chaussures enfant
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Robe d'été femme
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Shampoing L'Oréal Elvive
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,iPhone 13 (reconditionné)
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",4,positive,Crème Nivea visage
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Chaussures enfant
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Adidas Ultraboost 22
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",5,positive,Parfum Dior (tester)
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Adidas Ultraboost 22
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",2,negative,Écouteurs sans fil
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Poêle Tefal 28cm
+"J'adore ce produit ! Conforme à la description, rien à redire.",4,positive,Shampoing L'Oréal Elvive
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Table basse salon
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Montre homme
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Chaussures enfant
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Adidas Ultraboost 22
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Écouteurs sans fil
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Service à thé marocain
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Casque Bluetooth JBL
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Samsung Galaxy A15
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Robe d'été femme
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",5,positive,Robe d'été femme
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",5,positive,Cartable scolaire
+3 jours pour la livraison puis produit cassé. Inadmissible !,1,negative,Crème Nivea visage
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Parfum Dior (tester)
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Parfum Dior (tester)
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Crème Nivea visage
+Pas mal pour le prix. Quelques petits défauts mais dans l'ensemble OK.,3,neutral,Table basse salon
+"J'adore ce produit ! Conforme à la description, rien à redire.",5,positive,Chaussures enfant
+Arnaque totale ! Produit non conforme et remboursement refusé.,1,negative,Casque Bluetooth JBL
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",4,positive,iPhone 13 (reconditionné)
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Machine à laver Beko 7kg
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Cartable scolaire
+"Bon produit, solide et durable. Je le recommande sans hésitation.",5,positive,Montre homme
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Machine à laver Beko 7kg
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Écouteurs sans fil
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Machine à laver Beko 7kg
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",5,positive,Coussin décoratif
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Robe d'été femme
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Casque Bluetooth JBL
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Robe d'été femme
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Casque Bluetooth JBL
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",5,positive,Crème Nivea visage
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Cartable scolaire
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,5,positive,Poêle Tefal 28cm
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Djellaba homme marocaine
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",5,positive,iPhone 13 (reconditionné)
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Poêle Tefal 28cm
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Djellaba homme marocaine
+"Bon produit, solide et durable. Je le recommande sans hésitation.",4,positive,iPhone 13 (reconditionné)
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",4,positive,Adidas Ultraboost 22
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Réfrigérateur LG 300L
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Machine à laver Beko 7kg
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Crème Nivea visage
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Shampoing L'Oréal Elvive
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Machine à laver Beko 7kg
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Tecno Spark 20C
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Crème Nivea visage
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",2,negative,Casque Bluetooth JBL
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,1,negative,Adidas Ultraboost 22
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,Adidas Ultraboost 22
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",4,positive,Chaussures enfant
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Écouteurs sans fil
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Réfrigérateur LG 300L
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",2,negative,Shampoing L'Oréal Elvive
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Casque Bluetooth JBL
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Coussin décoratif
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Coussin décoratif
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",4,positive,Casque Bluetooth JBL
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,1,negative,Chaussures enfant
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Adidas Ultraboost 22
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Machine à laver Beko 7kg
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,iPhone 13 (reconditionné)
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",5,positive,Robe d'été femme
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Poêle Tefal 28cm
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Écouteurs sans fil
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Nike Air Max 270
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,2,negative,Shampoing L'Oréal Elvive
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,4,positive,Tecno Spark 20C
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Machine à laver Beko 7kg
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Chaussures enfant
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Casque Bluetooth JBL
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Casque Bluetooth JBL
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Samsung Galaxy A15
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Casque Bluetooth JBL
+Très bon article ! Correspond bien à la description. Je rachèterai.,5,positive,Réfrigérateur LG 300L
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Tecno Spark 20C
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",4,positive,Montre homme
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Samsung Galaxy A15
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Coussin décoratif
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",4,positive,Djellaba homme marocaine
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Adidas Ultraboost 22
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Samsung Galaxy A15
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Parfum Dior (tester)
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Casque Bluetooth JBL
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",4,positive,Poêle Tefal 28cm
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Parfum Dior (tester)
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Cartable scolaire
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Table basse salon
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Nike Air Max 270
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",5,positive,Casque Bluetooth JBL
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Montre homme
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Robe d'été femme
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Djellaba homme marocaine
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",5,positive,Poêle Tefal 28cm
+"Service client inexistant, produit défectueux. À éviter absolument.",2,negative,Adidas Ultraboost 22
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Tecno Spark 20C
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Montre homme
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,iPhone 13 (reconditionné)
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Table basse salon
+Arnaque totale ! Produit non conforme et remboursement refusé.,1,negative,Tecno Spark 20C
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",1,negative,Réfrigérateur LG 300L
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Réfrigérateur LG 300L
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Réfrigérateur LG 300L
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Tecno Spark 20C
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Coussin décoratif
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,iPhone 13 (reconditionné)
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Chaussures enfant
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Montre homme
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,Cartable scolaire
+3 jours pour la livraison puis produit cassé. Inadmissible !,1,negative,Réfrigérateur LG 300L
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Casque Bluetooth JBL
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Machine à laver Beko 7kg
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Poêle Tefal 28cm
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Casque Bluetooth JBL
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Crème Nivea visage
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",1,negative,Cartable scolaire
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Cartable scolaire
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",4,positive,Djellaba homme marocaine
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",2,negative,Casque Bluetooth JBL
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Djellaba homme marocaine
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Poêle Tefal 28cm
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Table basse salon
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Parfum Dior (tester)
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Chaussures enfant
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Service à thé marocain
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Crème Nivea visage
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Réfrigérateur LG 300L
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Djellaba homme marocaine
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",4,positive,Chaussures enfant
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",5,positive,Coussin décoratif
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Cartable scolaire
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Crème Nivea visage
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Réfrigérateur LG 300L
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Coussin décoratif
+Très déçu ! Le produit ne correspond pas du tout à la description.,2,negative,Crème Nivea visage
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Réfrigérateur LG 300L
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",2,negative,iPhone 13 (reconditionné)
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,iPhone 13 (reconditionné)
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Parfum Dior (tester)
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Casque Bluetooth JBL
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,4,positive,Service à thé marocain
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Écouteurs sans fil
+"Qualité super, prix raisonnable. Je recommande vivement à tout le monde.",4,positive,Cartable scolaire
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",4,positive,Coussin décoratif
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Casque Bluetooth JBL
+Très déçu ! Le produit ne correspond pas du tout à la description.,1,negative,iPhone 13 (reconditionné)
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Parfum Dior (tester)
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Crème Nivea visage
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",4,positive,Adidas Ultraboost 22
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Nike Air Max 270
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",1,negative,Parfum Dior (tester)
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,2,negative,Poêle Tefal 28cm
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,iPhone 13 (reconditionné)
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Tecno Spark 20C
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Service à thé marocain
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Réfrigérateur LG 300L
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Écouteurs sans fil
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Coussin décoratif
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Coussin décoratif
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Robe d'été femme
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Djellaba homme marocaine
+"Très mauvaise expérience, produit défectueux et livraison en retard.",2,negative,Cartable scolaire
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Samsung Galaxy A15
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",2,negative,Poêle Tefal 28cm
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Djellaba homme marocaine
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Crème Nivea visage
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,iPhone 13 (reconditionné)
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,Poêle Tefal 28cm
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Machine à laver Beko 7kg
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Service à thé marocain
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Réfrigérateur LG 300L
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,Machine à laver Beko 7kg
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Crème Nivea visage
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Écouteurs sans fil
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Montre homme
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",1,negative,Casque Bluetooth JBL
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,iPhone 13 (reconditionné)
+Très déçu ! Le produit ne correspond pas du tout à la description.,2,negative,Poêle Tefal 28cm
+Ma 3jebniach bzzaf walakin ma ghletch. Fiha w fiha.,3,neutral,Service à thé marocain
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Réfrigérateur LG 300L
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Djellaba homme marocaine
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",5,positive,Réfrigérateur LG 300L
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Parfum Dior (tester)
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Cartable scolaire
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Robe d'été femme
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Montre homme
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,Casque Bluetooth JBL
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Samsung Galaxy A15
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,iPhone 13 (reconditionné)
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Cartable scolaire
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Samsung Galaxy A15
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Robe d'été femme
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Tecno Spark 20C
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,2,negative,Robe d'été femme
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,Djellaba homme marocaine
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Poêle Tefal 28cm
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Djellaba homme marocaine
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Chaussures enfant
+"Très satisfait, comme sur la photo. Service client au top.",4,positive,Parfum Dior (tester)
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Tecno Spark 20C
+Pas mal pour le prix. Quelques petits défauts mais dans l'ensemble OK.,3,neutral,Coussin décoratif
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,4,positive,Montre homme
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Cartable scolaire
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,Cartable scolaire
+Pas mal pour le prix. Quelques petits défauts mais dans l'ensemble OK.,3,neutral,Table basse salon
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,iPhone 13 (reconditionné)
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Parfum Dior (tester)
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,2,negative,Service à thé marocain
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,4,positive,Coussin décoratif
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,iPhone 13 (reconditionné)
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,iPhone 13 (reconditionné)
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Tecno Spark 20C
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",4,positive,Robe d'été femme
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Robe d'été femme
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",1,negative,iPhone 13 (reconditionné)
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Shampoing L'Oréal Elvive
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Djellaba homme marocaine
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Robe d'été femme
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Réfrigérateur LG 300L
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Shampoing L'Oréal Elvive
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Nike Air Max 270
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Casque Bluetooth JBL
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Tecno Spark 20C
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",4,positive,Djellaba homme marocaine
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",5,positive,Écouteurs sans fil
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Montre homme
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Réfrigérateur LG 300L
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Service à thé marocain
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Service à thé marocain
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Adidas Ultraboost 22
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Montre homme
+3 jours pour la livraison puis produit cassé. Inadmissible !,1,negative,Machine à laver Beko 7kg
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Chaussures enfant
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Table basse salon
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Service à thé marocain
+Produit correct mais pas exceptionnel. Livraison un peu longue.,3,neutral,Machine à laver Beko 7kg
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Coussin décoratif
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",4,positive,Chaussures enfant
+Très déçu ! Le produit ne correspond pas du tout à la description.,2,negative,Parfum Dior (tester)
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Montre homme
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",2,negative,Réfrigérateur LG 300L
+"La qualité est acceptable, rien de spécial. Livraison normale.",3,neutral,Adidas Ultraboost 22
+"Produit de mauvaise qualité, cassé dès la première utilisation. Arnaque !",1,negative,Coussin décoratif
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",1,negative,Coussin décoratif
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Service à thé marocain
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,2,negative,Adidas Ultraboost 22
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Réfrigérateur LG 300L
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Poêle Tefal 28cm
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Crème Nivea visage
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Service à thé marocain
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Adidas Ultraboost 22
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,Service à thé marocain
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Table basse salon
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Samsung Galaxy A15
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",5,positive,Robe d'été femme
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Service à thé marocain
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Shampoing L'Oréal Elvive
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Tecno Spark 20C
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",5,positive,Écouteurs sans fil
+"Service client inexistant, produit défectueux. À éviter absolument.",1,negative,iPhone 13 (reconditionné)
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Djellaba homme marocaine
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,1,negative,Casque Bluetooth JBL
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Nike Air Max 270
+3 jours pour la livraison puis produit cassé. Inadmissible !,2,negative,Montre homme
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Coussin décoratif
+"Super produit, très résistant. Ma famille est ravie de cet achat.",4,positive,Service à thé marocain
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Montre homme
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Table basse salon
+"Très mauvaise expérience, produit défectueux et livraison en retard.",1,negative,Nike Air Max 270
+"Bon produit, solide et durable. Je le recommande sans hésitation.",5,positive,Parfum Dior (tester)
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",5,positive,Casque Bluetooth JBL
+Très déçu ! Le produit ne correspond pas du tout à la description.,2,negative,Robe d'été femme
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Cartable scolaire
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",4,positive,Casque Bluetooth JBL
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Poêle Tefal 28cm
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,iPhone 13 (reconditionné)
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,2,negative,Réfrigérateur LG 300L
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Parfum Dior (tester)
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Table basse salon
+"Produit de qualité, livraison dans les délais. Très bonne expérience.",5,positive,iPhone 13 (reconditionné)
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,Shampoing L'Oréal Elvive
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,Djellaba homme marocaine
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Adidas Ultraboost 22
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Coussin décoratif
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",2,negative,Table basse salon
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Poêle Tefal 28cm
+"Super produit, très résistant. Ma famille est ravie de cet achat.",5,positive,Chaussures enfant
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Coussin décoratif
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Coussin décoratif
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",2,negative,Service à thé marocain
+"Khab danni bzzaf, kan mstans shi 7aja ahsen. L matière kient rdiya.",2,negative,Samsung Galaxy A15
+Super expérience d'achat sur Jumia ! Tout s'est bien passé.,5,positive,Parfum Dior (tester)
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Parfum Dior (tester)
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Montre homme
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",4,positive,Cartable scolaire
+Produit complètement différent de la photo. Très mauvaise qualité.,1,negative,Coussin décoratif
+"Très mauvaise expérience, produit défectueux et livraison en retard.",2,negative,Écouteurs sans fil
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Montre homme
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Nike Air Max 270
+"J'adore ce produit ! Conforme à la description, rien à redire.",5,positive,Crème Nivea visage
+"Bon produit, solide et durable. Je le recommande sans hésitation.",5,positive,Machine à laver Beko 7kg
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Nike Air Max 270
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Coussin décoratif
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",4,positive,Shampoing L'Oréal Elvive
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Table basse salon
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Coussin décoratif
+"Wakha mzyan, walakin kan mstans shwiya ahsen. Dans l'ensemble bien.",3,neutral,Parfum Dior (tester)
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",5,positive,Écouteurs sans fil
+"Mzyan had chi, wselni sria3 w ma3ndoch chi mochkil. 5 étoiles.",5,positive,Poêle Tefal 28cm
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,2,negative,Coussin décoratif
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Djellaba homme marocaine
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Poêle Tefal 28cm
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Chaussures enfant
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,Réfrigérateur LG 300L
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Djellaba homme marocaine
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Samsung Galaxy A15
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,iPhone 13 (reconditionné)
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Parfum Dior (tester)
+"Had l produit zwine bzzaf, sria3 f livraison w taman mzyan. Merci.",5,positive,Écouteurs sans fil
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,iPhone 13 (reconditionné)
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Service à thé marocain
+"Très bon produit, je suis très satisfait de mon achat. Livraison rapide.",4,positive,Casque Bluetooth JBL
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",1,negative,Écouteurs sans fil
+"Ghachi w khayb, mabghitch nchri mn had l site mra okhra. Arnaque.",2,negative,Poêle Tefal 28cm
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",5,positive,Service à thé marocain
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Parfum Dior (tester)
+"Marayana bzzaf, khdma kwaysa w taman mzyan. Ghir sakkoum.",4,positive,Djellaba homme marocaine
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",1,negative,Coussin décoratif
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Adidas Ultraboost 22
+"Khayb bzzaf, had l article machi ki l sora. Ma nwssihouch l 7edd.",1,negative,Parfum Dior (tester)
+"Moyen, ni bien ni mal. Correspond à la description basique.",3,neutral,Robe d'été femme
+"Très satisfait, comme sur la photo. Service client au top.",5,positive,Table basse salon
+"Had chi 3adi, machi zwine w machi khayb. Prix raisonnable au moins.",3,neutral,Tecno Spark 20C
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Nike Air Max 270
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,iPhone 13 (reconditionné)
+"Khdm mezyan, mabghitch ghir hada. Shokran l team dyel jumia.",4,positive,Nike Air Max 270
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",5,positive,Robe d'été femme
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Tecno Spark 20C
+"Ghachi bzzaf, l article machi ki lwsf. Ma nchrilich mn jumia mra okhra.",2,negative,Cartable scolaire
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Parfum Dior (tester)
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,Poêle Tefal 28cm
+Parfait ! Fonctionne très bien depuis le premier jour. Rien à dire.,5,positive,Chaussures enfant
+"Service client inexistant, produit défectueux. À éviter absolument.",1,negative,Djellaba homme marocaine
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,1,negative,Cartable scolaire
+Très déçu ! Le produit ne correspond pas du tout à la description.,2,negative,Montre homme
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",1,negative,Table basse salon
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,2,negative,Montre homme
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",5,positive,Djellaba homme marocaine
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Casque Bluetooth JBL
+"Weslni l article mkser, l emballage kien dyer. Machi normal had chi.",1,negative,Machine à laver Beko 7kg
+"Livraison rapide, produit conforme. Je suis client fidèle de Jumia.",4,positive,Djellaba homme marocaine
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Poêle Tefal 28cm
+"Qualité catastrophique, le produit a lâché après 2 jours seulement.",1,negative,Tecno Spark 20C
+"Wselni f waqto, l emballage kien zwine. Machi mochkil, kolchi tamam.",4,positive,Shampoing L'Oréal Elvive
+Ne fonctionne pas ! J'ai essayé de contacter le service client sans succès.,2,negative,Poêle Tefal 28cm
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,1,negative,Parfum Dior (tester)
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Écouteurs sans fil
+"Bon produit, solide et durable. Je le recommande sans hésitation.",4,positive,Écouteurs sans fil
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Table basse salon
+Produit bon marché qui se voit. La qualité est très en dessous du prix.,1,negative,Shampoing L'Oréal Elvive
+"Mzyan bzzaf, khdma mezyana w livraison sria3a. Kanawssi biha.",5,positive,Djellaba homme marocaine
+"Product is excellent, exactly as described. Happy with Jumia service.",5,positive,Poêle Tefal 28cm
+"Mezyan had l article, kolchi khdm b kher. Chokran Jumia.",5,positive,Réfrigérateur LG 300L
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Service à thé marocain
+"Mzyan normale, machi zwin bzzaf walakin kafi. Livraison tardé chwiya.",3,neutral,Crème Nivea visage
+Produit complètement différent de la photo. Très mauvaise qualité.,2,negative,Robe d'été femme
+Article reçu en bon état mais le délai de livraison était de 5 jours.,3,neutral,Cartable scolaire
+"Correct, mais j'attendais mieux pour ce prix. Emballage un peu abîmé.",3,neutral,Table basse salon
+"Khayb bzzaf had chi, machi ki limage. Bghit nrddo walakin service khayb.",2,negative,Réfrigérateur LG 300L
+"Bonne qualité pour le prix. Livraison en 2 jours seulement, impeccable.",5,positive,Casque Bluetooth JBL
+Arnaque totale ! Produit non conforme et remboursement refusé.,2,negative,Nike Air Max 270
+"Kont mkhayyef ndiro commande ligne, walakin kolchi tamam. Satisfied.",5,positive,Écouteurs sans fil
+"3adi had l article, machi kter wala a9al. Ki 3ndkom wakt chrio.",3,neutral,Tecno Spark 20C
+"Zwine bzzaf had l article, chritouh mn jumia w ana msar7. Kanawssi.",4,positive,Réfrigérateur LG 300L
+Weslni article khrij 3la description. Déçu et en attente de remboursement.,1,negative,Service à thé marocain
+"Bof, pas impressionné mais pas déçu non plus. Qualité standard.",3,neutral,Adidas Ultraboost 22
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",4,positive,Nike Air Max 270
+Arnaque totale ! Produit non conforme et remboursement refusé.,1,negative,Écouteurs sans fil
+"Excellent rapport qualité-prix. Emballage soigné, produit intact.",4,positive,Montre homme
+"L khadma dial support khayba bzzaf, ma3aounich. Déçu de Jumia.",2,negative,Adidas Ultraboost 22
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,4,positive,Samsung Galaxy A15
+"Had l produit 3jebni bzzaf, zwine f l 9iyam w f sso3r. Recommandé.",5,positive,Tecno Spark 20C
+"Product is excellent, exactly as described. Happy with Jumia service.",4,positive,Coussin décoratif
+Parfait pour l'utilisation quotidienne. Prix abordable et bonne qualité.,5,positive,iPhone 13 (reconditionné)
+Produit comme décrit mais assez basique. Service de livraison correct.,3,neutral,Table basse salon
+"Bon produit, solide et durable. Je le recommande sans hésitation.",4,positive,Djellaba homme marocaine
